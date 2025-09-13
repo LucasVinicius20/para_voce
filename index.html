@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para você!!!</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>Para minha querida, Estefane.</strong>
+                        <p>
+                           Oiii, Bemmm. Passei aqui pra dizer que o que eu estava fazendo era isso e que você é uma pessoa muito especial pra mim. Hoje quando tu me disse que eu era falar comigo era uma parte importante do seu dia eu fiquei feliz. Pois, vc é uma parte bem especial de mim e o quanto você me faz feliz e o quanto vc me apoia não esta escrito. Bom, muito obrigado por ser tão importante na minha vida e eu resolvi usar meus conhecimentos de informática pra tentar fazer algo diferente pra ti. Espero que você goste e sempre que quiser pode olhar isso para lembrar da nossa amizade e que servimos um Deus tão grande e que eu agradeço a ele por ter posto você na minha vida!!
+                        </p>
+                    </div>
+                    <div class="buttons">
+                        <button class="btn yes" onclick="sim()">Clica aqui!!</button>
+                    </div>
+                    <div class="foto">
+                        <img src="nossa foto.jpeg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        const envelopeWrapper = document.querySelector('.envelope-wrapper');
+        envelopeWrapper.addEventListener('click', () => {
+            envelopeWrapper.classList.toggle('flap');
+            envelopeWrapper.classList.toggle('open-letter');
+        });
+
+        function sim(){
+            alert("Muito obrigado por estar na minha vida. Você é incrivel ❤❤");
+        }
+
+    </script>
+</body>
+</html>
